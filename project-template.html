@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edu3D - Detall del Projecte</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .detail-hero {
+            height: 40vh;
+            background-color: var(--primary);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .detail-hero img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.6;
+        }
+
+        .detail-hero-content {
+            position: absolute;
+            text-align: center;
+            color: white;
+            z-index: 10;
+            padding: 2rem;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(5px);
+            border-radius: var(--radius);
+            max-width: 800px;
+        }
+
+        .detail-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .content-container {
+            max-width: 900px;
+            margin: -4rem auto 4rem;
+            position: relative;
+            z-index: 20;
+            background: white;
+            padding: 3rem;
+            border-radius: 2rem;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .section-block {
+            margin-bottom: 3rem;
+        }
+
+        .section-block h2 {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 1.5rem;
+            color: var(--primary-dark);
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 0.5rem;
+        }
+
+        .criteria-box {
+            background: #fdf2f8;
+            /* pink-50 */
+            border-left: 4px solid var(--secondary);
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+        }
+
+        .back-nav {
+            padding: 2rem 0;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .back-link:hover {
+            color: var(--primary);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo" style="text-decoration: none;">
+                <i data-lucide="box"></i>
+                <span>Edu3D Catalunya</span>
+            </a>
+            <nav>
+                <a href="index.html#propostes">Tornar a Propostes</a>
+                <a href="https://projectes.xtec.cat/nou-curriculum/educacio-basica/" target="_blank">Currículum</a>
+            </nav>
+        </div>
+    </header>
+
+    <div id="project-app">
+        <!-- Content injected here via JS or static file generation -->
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

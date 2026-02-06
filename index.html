@@ -1,0 +1,616 @@
+﻿<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduCAT en 3D: Disseny 3D a l'Aula</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js');
+        }
+    </script>
+    <style>
+        .hero-image-wrapper {
+            background: linear-gradient(135deg, #e0f2fe 0%, #ffffff 100%);
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 400px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-scene {
+            position: relative;
+            width: 300px;
+            height: 300px;
+            transform: perspective(1000px) rotateX(10deg);
+        }
+
+        .hero-item {
+            position: absolute;
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e2e8f0;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .item-1 {
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .item-2 {
+            top: 50%;
+            right: 10%;
+            animation-delay: 1s;
+        }
+
+        .item-3 {
+            bottom: 10%;
+            left: 20%;
+            animation-delay: 2s;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-20px) rotate(5deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo">
+                <i data-lucide="box"></i>
+                <span>EduCAT en 3D</span>
+            </div>
+            <nav>
+                <a href="#introduccio">Introducció</a>
+                <a href="#propostes">Propostes</a>
+                <a href="https://projectes.xtec.cat/nou-curriculum/educacio-basica/" target="_blank">Currículum</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <h1>El Futur a les Seves Mans: <br> <span class="gradient-text">Disseny 3D a les aules</span></h1>
+                <p>Descobreix com el disseny i la impressió 3D transformen l'aprenentatge, fomentant
+                    la creativitat, la visió espacial i la resolució de reptes STEAM.</p>
+                <a href="#propostes" class="btn-primary">Explorar Activitats</a>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class='hero-scene'>
+                    <div class='hero-item item-1'><i data-lucide='landmark'
+                            style='width:60px; height:60px; color:#f59e0b;'></i></div>
+                    <div class='hero-item item-2'><i data-lucide='microscope'
+                            style='width:80px; height:80px; color:#8b5cf6;'></i></div>
+                    <div class='hero-item item-3'><i data-lucide='rocket'
+                            style='width:50px; height:50px; color:#0284c7;'></i></div>
+                    <div
+                        style='position:absolute; bottom:20px; right:0; transform:perspective(1000px) rotateX(45deg); width:200px; height:150px; background:#0284c715; border:3px solid #0284c730; border-radius:20px;'>
+                    </div>
+                </div>
+                <div class="floating-badge">
+                    <i data-lucide="printer"></i>
+                    <span>Cultura Maker</span>
+                </div>
+            </div>
+        </div>
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </section>
+
+    <section id="introduccio" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Per què Disseny 3D a l'Aula?</h2>
+                <p>Beneficis clau per al desenvolupament competencial de l'alumnat</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-bg"><i data-lucide="brain-circuit"></i></div>
+                    <h3>Pensament Computacional</h3>
+                    <p>Fomenta l'abstracció i la descomposició. L'alumne apren a desglossar estructures complexes en
+                        formes geomètriques bàsiques i lògiques.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-bg"><i data-lucide="shapes"></i></div>
+                    <h3>Visió Espacial</h3>
+                    <p>Millora la capacitat de rotació mental i la comprensió de volums, passant del dibuix pla a la
+                        creació en un espai tridimensional real.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-bg"><i data-lucide="lightbulb"></i></div>
+                    <h3>Creativitat Tangible</h3>
+                    <p>Augmenta la motivació en veure com les idees digitals es converteixen en objectes físics,
+                        generant un fort sentit de propietat i orgull.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-bg"><i data-lucide="refresh-cw"></i></div>
+                    <h3>Aprenentatge de l'Error</h3>
+                    <p>L'error esdevé part natural del procés iteratiu. Redissenyar i rectificar millora la resiliència
+                        i el creixement personal de l'estudiant.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-bg"><i data-lucide="layers"></i></div>
+                    <h3>STEAM Interdisciplinari</h3>
+                    <p>Connecta Ciència, Tecnologia, Enginyeria, Art i Matemàtiques en un laboratori de creació on la
+                        teoria esdevé pràctica de forma immediata.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-bg"><i data-lucide="heart-handshake"></i></div>
+                    <h3>Impacte Social i Ètic</h3>
+                    <p>Capacita l'alumnat per dissenyar solucions (com ajudes tècniques) que resolen problemes reals de
+                        la seva comunitat d'una manera inclusiva.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="propostes" class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>10 Propostes Didàctiques</h2>
+                <p>Aplicacions pràctiques connectades amb el Currículum de Catalunya</p>
+            </div>
+            <div class='projects-grid'> <a href='proposta-1.html' class='project-card-link'>
+                    <article class='project-card'>
+                        <div class='project-image'>
+                            <div
+                                style='width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, #8b5cf620 0%, #ffffff 100%); position:relative; overflow:hidden;'>
+                                <div
+                                    style='position:absolute; width:150%; height:150%; background:radial-gradient(circle, #8b5cf615 0%, transparent 70%); top:-25%; left:-25%;'>
+                                </div>
+
+                                <div
+                                    style='position:relative; width:108px; height:108px; display:flex; align-items:center; justify-content:center;'>
+                                    <!-- Cercle de fons decoratiu -->
+                                    <div
+                                        style='position:absolute; width:80%; height:80%; background:white; border-radius:50%; box-shadow:0 15px 35px rgba(0,0,0,0.08); z-index:1;'>
+                                    </div>
+
+                                    <!-- Icona Principal -->
+                                    <div
+                                        style='z-index:10; background:white; padding:9px; border-radius:1.5rem; box-shadow:0 10px 25px rgba(0,0,0,0.1); border: 2px solid #8b5cf630;'>
+                                        <i data-lucide='microscope' style='width:60px; height:60px; color:#8b5cf6;'></i>
+                                    </div>
+
+                                    <!-- Icones Secundàries (La "vinyeta") -->
+                                    <div
+                                        style='position:absolute; top:-12px; right:-12px; z-index:15; background:white; padding:6px; border-radius:1rem; box-shadow:0 8px 15px rgba(0,0,0,0.1);'>
+                                        <i data-lucide='puzzle' style='width:24px; height:24px; color:#8b5cf6;'></i>
+                                    </div>
+                                    <div
+                                        style='position:absolute; bottom:-6px; left:-6px; z-index:5; background:white; padding:4.8px; border-radius:0.8rem; box-shadow:0 5px 12px rgba(0,0,0,0.05); opacity:0.8;'>
+                                        <i data-lucide='atom' style='width:18px; height:18px; color:#8b5cf6;'></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class='tag'>Medi</span>
+                        </div>
+                        <div class='project-content'>
+                            <h3>1. La Cèl·lula: Un Trensaclosques Invisible</h3>
+                            <p class='desc'>Un laboratori de ciències vol ensenyar com funcionen les cèl·lules sense
+                                microscopis. Crea un model 3D on el nucli i els orgànuls encaixin perfectament.</p>
+                            <div class='read-more'>Explora el repte <i data-lucide='arrow-right'></i></div>
+                        </div>
+                    </article>
+                </a> <a href='proposta-2.html' class='project-card-link'>
+                    <article class='project-card'>
+                        <div class='project-image'>
+                            <div
+                                style='width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, #f59e0b20 0%, #ffffff 100%); position:relative; overflow:hidden;'>
+                                <div
+                                    style='position:absolute; width:150%; height:150%; background:radial-gradient(circle, #f59e0b15 0%, transparent 70%); top:-25%; left:-25%;'>
+                                </div>
+
+                                <div
+                                    style='position:relative; width:108px; height:108px; display:flex; align-items:center; justify-content:center;'>
+                                    <!-- Cercle de fons decoratiu -->
+                                    <div
+                                        style='position:absolute; width:80%; height:80%; background:white; border-radius:50%; box-shadow:0 15px 35px rgba(0,0,0,0.08); z-index:1;'>
+                                    </div>
+
+                                    <!-- Icona Principal -->
+                                    <div
+                                        style='z-index:10; background:white; padding:9px; border-radius:1.5rem; box-shadow:0 10px 25px rgba(0,0,0,0.1); border: 2px solid #f59e0b30;'>
+                                        <i data-lucide='landmark' style='width:60px; height:60px; color:#f59e0b;'></i>
+                                    </div>
+
+                                    <!-- Icones Secundàries (La "vinyeta") -->
+                                    <div
+                                        style='position:absolute; top:-12px; right:-12px; z-index:15; background:white; padding:6px; border-radius:1rem; box-shadow:0 8px 15px rgba(0,0,0,0.1);'>
+                                        <i data-lucide='search' style='width:24px; height:24px; color:#f59e0b;'></i>
+                                    </div>
+                                    <div
+                                        style='position:absolute; bottom:-6px; left:-6px; z-index:5; background:white; padding:4.8px; border-radius:0.8rem; box-shadow:0 5px 12px rgba(0,0,0,0.05); opacity:0.8;'>
+                                        <i data-lucide='map-pin' style='width:18px; height:18px; color:#f59e0b;'></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class='tag'>Medi</span>
+                        </div>
+                        <div class='project-content'>
+                            <h3>2. Monuments: Rèpliques del Passat</h3>
+                            <p class='desc'>El museu necessita peces que càpiguen en una maleta. Investiga un monument
+                                real i dissenya la seva rèplica digital a escala.</p>
+                            <div class='read-more'>Explora el repte <i data-lucide='arrow-right'></i></div>
+                        </div>
+                    </article>
+                </a> <a href='proposta-3.html' class='project-card-link'>
+                    <article class='project-card'>
+                        <div class='project-image'>
+                            <div
+                                style='width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, #ef444420 0%, #ffffff 100%); position:relative; overflow:hidden;'>
+                                <div
+                                    style='position:absolute; width:150%; height:150%; background:radial-gradient(circle, #ef444415 0%, transparent 70%); top:-25%; left:-25%;'>
+                                </div>
+
+                                <div
+                                    style='position:relative; width:108px; height:108px; display:flex; align-items:center; justify-content:center;'>
+                                    <!-- Cercle de fons decoratiu -->
+                                    <div
+                                        style='position:absolute; width:80%; height:80%; background:white; border-radius:50%; box-shadow:0 15px 35px rgba(0,0,0,0.08); z-index:1;'>
+                                    </div>
+
+                                    <!-- Icona Principal -->
+                                    <div
+                                        style='z-index:10; background:white; padding:9px; border-radius:1.5rem; box-shadow:0 10px 25px rgba(0,0,0,0.1); border: 2px solid #ef444430;'>
+                                        <i data-lucide='hand' style='width:60px; height:60px; color:#ef4444;'></i>
+                                    </div>
+
+                                    <!-- Icones Secundàries (La "vinyeta") -->
+                                    <div
+                                        style='position:absolute; top:-12px; right:-12px; z-index:15; background:white; padding:6px; border-radius:1rem; box-shadow:0 8px 15px rgba(0,0,0,0.1);'>
+                                        <i data-lucide='pencil' style='width:24px; height:24px; color:#ef4444;'></i>
+                                    </div>
+                                    <div
+                                        style='position:absolute; bottom:-6px; left:-6px; z-index:5; background:white; padding:4.8px; border-radius:0.8rem; box-shadow:0 5px 12px rgba(0,0,0,0.05); opacity:0.8;'>
+                                        <i data-lucide='heart' style='width:18px; height:18px; color:#ef4444;'></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class='tag'>Medi</span>
+                        </div>
+                        <div class='project-content'>
+                            <h3>3. Adaptadors: Mans que Ajuden</h3>
+                            <p class='desc'>Dissenya un adaptador ergonòmic en 3D per fer que objectes quotidians siguin
+                                més fàcils d'usar per a tothom.</p>
+                            <div class='read-more'>Explora el repte <i data-lucide='arrow-right'></i></div>
+                        </div>
+                    </article>
+                </a> <a href='proposta-4.html' class='project-card-link'>
+                    <article class='project-card'>
+                        <div class='project-image'>
+                            <div
+                                style='width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, #10b98120 0%, #ffffff 100%); position:relative; overflow:hidden;'>
+                                <div
+                                    style='position:absolute; width:150%; height:150%; background:radial-gradient(circle, #10b98115 0%, transparent 70%); top:-25%; left:-25%;'>
+                                </div>
+
+                                <div
+                                    style='position:relative; width:108px; height:108px; display:flex; align-items:center; justify-content:center;'>
+                                    <!-- Cercle de fons decoratiu -->
+                                    <div
+                                        style='position:absolute; width:80%; height:80%; background:white; border-radius:50%; box-shadow:0 15px 35px rgba(0,0,0,0.08); z-index:1;'>
+                                    </div>
+
+                                    <!-- Icona Principal -->
+                                    <div
+                                        style='z-index:10; background:white; padding:9px; border-radius:1.5rem; box-shadow:0 10px 25px rgba(0,0,0,0.1); border: 2px solid #10b98130;'>
+                                        <i data-lucide='hammer' style='width:60px; height:60px; color:#10b981;'></i>
+                                    </div>
+
+                                    <!-- Icones Secundàries (La "vinyeta") -->
+                                    <div
+                                        style='position:absolute; top:-12px; right:-12px; z-index:15; background:white; padding:6px; border-radius:1rem; box-shadow:0 8px 15px rgba(0,0,0,0.1);'>
+                                        <i data-lucide='castle' style='width:24px; height:24px; color:#10b981;'></i>
+                                    </div>
+                                    <div
+                                        style='position:absolute; bottom:-6px; left:-6px; z-index:5; background:white; padding:4.8px; border-radius:0.8rem; box-shadow:0 5px 12px rgba(0,0,0,0.05); opacity:0.8;'>
+                                        <i data-lucide='target' style='width:18px; height:18px; color:#10b981;'></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class='tag'>Medi</span>
+                        </div>
+                        <div class='project-content'>
+                            <h3>4. Catapulta: L'Enginy del Castell</h3>
+                            <p class='desc'>Dissenya una mini-catapulta funcional per enviar missatges secrets per sobre
+                                de les altes muralles del castell.</p>
+                            <div class='read-more'>Explora el repte <i data-lucide='arrow-right'></i></div>
+                        </div>
+                    </article>
+                </a> <a href='proposta-5.html' class='project-card-link'>
+                    <article class='project-card'>
+                        <div class='project-image'>
+                            <div
+                                style='width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, #3b82f620 0%, #ffffff 100%); position:relative; overflow:hidden;'>
+                                <div
+                                    style='position:absolute; width:150%; height:150%; background:radial-gradient(circle, #3b82f615 0%, transparent 70%); top:-25%; left:-25%;'>
+                                </div>
+
+                                <div
+                                    style='position:relative; width:108px; height:108px; display:flex; align-items:center; justify-content:center;'>
+                                    <!-- Cercle de fons decoratiu -->
+                                    <div
+                                        style='position:absolute; width:80%; height:80%; background:white; border-radius:50%; box-shadow:0 15px 35px rgba(0,0,0,0.08); z-index:1;'>
+                                    </div>
+
+                                    <!-- Icona Principal -->
+                                    <div
+                                        style='z-index:10; background:white; padding:9px; border-radius:1.5rem; box-shadow:0 10px 25px rgba(0,0,0,0.1); border: 2px solid #3b82f630;'>
+                                        <i data-lucide='home' style='width:60px; height:60px; color:#3b82f6;'></i>
+                                    </div>
+
+                                    <!-- Icones Secundàries (La "vinyeta") -->
+                                    <div
+                                        style='position:absolute; top:-12px; right:-12px; z-index:15; background:white; padding:6px; border-radius:1rem; box-shadow:0 8px 15px rgba(0,0,0,0.1);'>
+                                        <i data-lucide='layout' style='width:24px; height:24px; color:#3b82f6;'></i>
+                                    </div>
+                                    <div
+                                        style='position:absolute; bottom:-6px; left:-6px; z-index:5; background:white; padding:4.8px; border-radius:0.8rem; box-shadow:0 5px 12px rgba(0,0,0,0.05); opacity:0.8;'>
+                                        <i data-lucide='bed' style='width:18px; height:18px; color:#3b82f6;'></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class='tag'>Mates</span>
+                        </div>
+                        <div class='project-content'>
+                            <h3>5. L'Habitatge Sostenible</h3>
+                            <p class='desc'>Mesura el teu espai real i dissenya a escala digital la millor combinació
+                                perquè tots els teus mobles hi càpiguen.</p>
+                            <div class='read-more'>Explora el repte <i data-lucide='arrow-right'></i></div>
+                        </div>
+                    </article>
+                </a> <a href='proposta-6.html' class='project-card-link'>
+                    <article class='project-card'>
+                        <div class='project-image'>
+                            <div
+                                style='width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, #06b6d420 0%, #ffffff 100%); position:relative; overflow:hidden;'>
+                                <div
+                                    style='position:absolute; width:150%; height:150%; background:radial-gradient(circle, #06b6d415 0%, transparent 70%); top:-25%; left:-25%;'>
+                                </div>
+
+                                <div
+                                    style='position:relative; width:108px; height:108px; display:flex; align-items:center; justify-content:center;'>
+                                    <!-- Cercle de fons decoratiu -->
+                                    <div
+                                        style='position:absolute; width:80%; height:80%; background:white; border-radius:50%; box-shadow:0 15px 35px rgba(0,0,0,0.08); z-index:1;'>
+                                    </div>
+
+                                    <!-- Icona Principal -->
+                                    <div
+                                        style='z-index:10; background:white; padding:9px; border-radius:1.5rem; box-shadow:0 10px 25px rgba(0,0,0,0.1); border: 2px solid #06b6d430;'>
+                                        <i data-lucide='bar-chart-3'
+                                            style='width:60px; height:60px; color:#06b6d4;'></i>
+                                    </div>
+
+                                    <!-- Icones Secundàries (La "vinyeta") -->
+                                    <div
+                                        style='position:absolute; top:-12px; right:-12px; z-index:15; background:white; padding:6px; border-radius:1rem; box-shadow:0 8px 15px rgba(0,0,0,0.1);'>
+                                        <i data-lucide='thermometer'
+                                            style='width:24px; height:24px; color:#06b6d4;'></i>
+                                    </div>
+                                    <div
+                                        style='position:absolute; bottom:-6px; left:-6px; z-index:5; background:white; padding:4.8px; border-radius:0.8rem; box-shadow:0 5px 12px rgba(0,0,0,0.05); opacity:0.8;'>
+                                        <i data-lucide='cloud-lightning'
+                                            style='width:18px; height:18px; color:#06b6d4;'></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class='tag'>Medi</span>
+                        </div>
+                        <div class='project-content'>
+                            <h3>6. Dades: Tocar el Clima</h3>
+                            <p class='desc'>Converteix els números del canvi climàtic en una escultura digital que la
+                                gent pugui sentir amb els dits.</p>
+                            <div class='read-more'>Explora el repte <i data-lucide='arrow-right'></i></div>
+                        </div>
+                    </article>
+                </a> <a href='proposta-7.html' class='project-card-link'>
+                    <article class='project-card'>
+                        <div class='project-image'>
+                            <div
+                                style='width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, #ec489920 0%, #ffffff 100%); position:relative; overflow:hidden;'>
+                                <div
+                                    style='position:absolute; width:150%; height:150%; background:radial-gradient(circle, #ec489915 0%, transparent 70%); top:-25%; left:-25%;'>
+                                </div>
+
+                                <div
+                                    style='position:relative; width:108px; height:108px; display:flex; align-items:center; justify-content:center;'>
+                                    <!-- Cercle de fons decoratiu -->
+                                    <div
+                                        style='position:absolute; width:80%; height:80%; background:white; border-radius:50%; box-shadow:0 15px 35px rgba(0,0,0,0.08); z-index:1;'>
+                                    </div>
+
+                                    <!-- Icona Principal -->
+                                    <div
+                                        style='z-index:10; background:white; padding:9px; border-radius:1.5rem; box-shadow:0 10px 25px rgba(0,0,0,0.1); border: 2px solid #ec489930;'>
+                                        <i data-lucide='pencil' style='width:60px; height:60px; color:#ec4899;'></i>
+                                    </div>
+
+                                    <!-- Icones Secundàries (La "vinyeta") -->
+                                    <div
+                                        style='position:absolute; top:-12px; right:-12px; z-index:15; background:white; padding:6px; border-radius:1rem; box-shadow:0 8px 15px rgba(0,0,0,0.1);'>
+                                        <i data-lucide='brush' style='width:24px; height:24px; color:#ec4899;'></i>
+                                    </div>
+                                    <div
+                                        style='position:absolute; bottom:-6px; left:-6px; z-index:5; background:white; padding:4.8px; border-radius:0.8rem; box-shadow:0 5px 12px rgba(0,0,0,0.05); opacity:0.8;'>
+                                        <i data-lucide='ruler' style='width:18px; height:18px; color:#ec4899;'></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class='tag'>Mates</span>
+                        </div>
+                        <div class='project-content'>
+                            <h3>7. Organitzador: Tot al seu Lloc</h3>
+                            <p class='desc'>Mesura els teus llapis i material escolar per dissenyar un organitzador
+                                personalitzat que aprofiti l'espai del pupitre.</p>
+                            <div class='read-more'>Explora el repte <i data-lucide='arrow-right'></i></div>
+                        </div>
+                    </article>
+                </a> <a href='proposta-8.html' class='project-card-link'>
+                    <article class='project-card'>
+                        <div class='project-image'>
+                            <div
+                                style='width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, #15803d20 0%, #ffffff 100%); position:relative; overflow:hidden;'>
+                                <div
+                                    style='position:absolute; width:150%; height:150%; background:radial-gradient(circle, #15803d15 0%, transparent 70%); top:-25%; left:-25%;'>
+                                </div>
+
+                                <div
+                                    style='position:relative; width:108px; height:108px; display:flex; align-items:center; justify-content:center;'>
+                                    <!-- Cercle de fons decoratiu -->
+                                    <div
+                                        style='position:absolute; width:80%; height:80%; background:white; border-radius:50%; box-shadow:0 15px 35px rgba(0,0,0,0.08); z-index:1;'>
+                                    </div>
+
+                                    <!-- Icona Principal -->
+                                    <div
+                                        style='z-index:10; background:white; padding:9px; border-radius:1.5rem; box-shadow:0 10px 25px rgba(0,0,0,0.1); border: 2px solid #15803d30;'>
+                                        <i data-lucide='trees' style='width:60px; height:60px; color:#15803d;'></i>
+                                    </div>
+
+                                    <!-- Icones Secundàries (La "vinyeta") -->
+                                    <div
+                                        style='position:absolute; top:-12px; right:-12px; z-index:15; background:white; padding:6px; border-radius:1rem; box-shadow:0 8px 15px rgba(0,0,0,0.1);'>
+                                        <i data-lucide='sun' style='width:24px; height:24px; color:#15803d;'></i>
+                                    </div>
+                                    <div
+                                        style='position:absolute; bottom:-6px; left:-6px; z-index:5; background:white; padding:4.8px; border-radius:0.8rem; box-shadow:0 5px 12px rgba(0,0,0,0.05); opacity:0.8;'>
+                                        <i data-lucide='palette' style='width:18px; height:18px; color:#15803d;'></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class='tag'>Medi</span>
+                        </div>
+                        <div class='project-content'>
+                            <h3>8. El Nostre Pati Ideal</h3>
+                            <p class='desc'>Dissenya millores per al pati de l'escola integrant zones de joc i verds en
+                                l'espai real del centre.</p>
+                            <div class='read-more'>Explora el repte <i data-lucide='arrow-right'></i></div>
+                        </div>
+                    </article>
+                </a> <a href='proposta-9.html' class='project-card-link'>
+                    <article class='project-card'>
+                        <div class='project-image'>
+                            <div
+                                style='width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, #22c55e20 0%, #ffffff 100%); position:relative; overflow:hidden;'>
+                                <div
+                                    style='position:absolute; width:150%; height:150%; background:radial-gradient(circle, #22c55e15 0%, transparent 70%); top:-25%; left:-25%;'>
+                                </div>
+
+                                <div
+                                    style='position:relative; width:108px; height:108px; display:flex; align-items:center; justify-content:center;'>
+                                    <!-- Cercle de fons decoratiu -->
+                                    <div
+                                        style='position:absolute; width:80%; height:80%; background:white; border-radius:50%; box-shadow:0 15px 35px rgba(0,0,0,0.08); z-index:1;'>
+                                    </div>
+
+                                    <!-- Icona Principal -->
+                                    <div
+                                        style='z-index:10; background:white; padding:9px; border-radius:1.5rem; box-shadow:0 10px 25px rgba(0,0,0,0.1); border: 2px solid #22c55e30;'>
+                                        <i data-lucide='map' style='width:60px; height:60px; color:#22c55e;'></i>
+                                    </div>
+
+                                    <!-- Icones Secundàries (La "vinyeta") -->
+                                    <div
+                                        style='position:absolute; top:-12px; right:-12px; z-index:15; background:white; padding:6px; border-radius:1rem; box-shadow:0 8px 15px rgba(0,0,0,0.1);'>
+                                        <i data-lucide='leaf' style='width:24px; height:24px; color:#22c55e;'></i>
+                                    </div>
+                                    <div
+                                        style='position:absolute; bottom:-6px; left:-6px; z-index:5; background:white; padding:4.8px; border-radius:0.8rem; box-shadow:0 5px 12px rgba(0,0,0,0.05); opacity:0.8;'>
+                                        <i data-lucide='flame' style='width:18px; height:18px; color:#22c55e;'></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class='tag'>Medi</span>
+                        </div>
+                        <div class='project-content'>
+                            <h3>9. Diorames d'Ecosistemes</h3>
+                            <p class='desc'>Crea un model digital que representi amb precisió l'equilibri de vida en un
+                                escull de coral o una selva tropical.</p>
+                            <div class='read-more'>Explora el repte <i data-lucide='arrow-right'></i></div>
+                        </div>
+                    </article>
+                </a> <a href='proposta-10.html' class='project-card-link'>
+                    <article class='project-card'>
+                        <div class='project-image'>
+                            <div
+                                style='width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, #4f46e520 0%, #ffffff 100%); position:relative; overflow:hidden;'>
+                                <div
+                                    style='position:absolute; width:150%; height:150%; background:radial-gradient(circle, #4f46e515 0%, transparent 70%); top:-25%; left:-25%;'>
+                                </div>
+
+                                <div
+                                    style='position:relative; width:108px; height:108px; display:flex; align-items:center; justify-content:center;'>
+                                    <!-- Cercle de fons decoratiu -->
+                                    <div
+                                        style='position:absolute; width:80%; height:80%; background:white; border-radius:50%; box-shadow:0 15px 35px rgba(0,0,0,0.08); z-index:1;'>
+                                    </div>
+
+                                    <!-- Icona Principal -->
+                                    <div
+                                        style='z-index:10; background:white; padding:9px; border-radius:1.5rem; box-shadow:0 10px 25px rgba(0,0,0,0.1); border: 2px solid #4f46e530;'>
+                                        <i data-lucide='building-2' style='width:60px; height:60px; color:#4f46e5;'></i>
+                                    </div>
+
+                                    <!-- Icones Secundàries (La "vinyeta") -->
+                                    <div
+                                        style='position:absolute; top:-12px; right:-12px; z-index:15; background:white; padding:6px; border-radius:1rem; box-shadow:0 8px 15px rgba(0,0,0,0.1);'>
+                                        <i data-lucide='users' style='width:24px; height:24px; color:#4f46e5;'></i>
+                                    </div>
+                                    <div
+                                        style='position:absolute; bottom:-6px; left:-6px; z-index:5; background:white; padding:4.8px; border-radius:0.8rem; box-shadow:0 5px 12px rgba(0,0,0,0.05); opacity:0.8;'>
+                                        <i data-lucide='door-open' style='width:18px; height:18px; color:#4f46e5;'></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <span class='tag'>Medi</span>
+                        </div>
+                        <div class='project-content'>
+                            <h3>10. La Missió: Ciutat Sostenible</h3>
+                            <p class='desc'>Mesura el vestíbul i els passadissos i dissenya l'estructura del centre
+                                perquè els nens de 1r el puguin conèixer.</p>
+                            <div class='read-more'>Explora el repte <i data-lucide='arrow-right'></i></div>
+                        </div>
+                    </article>
+            </div>
+    </section>
+    <footer>
+        <div class='container footer-content'>
+            <div class='footer-logo'><i data-lucide='box'></i>
+                <p>Recurs educatiu creat per al suport de la competència digital docent.</p>
+            </div>
+            <div class='copyright'> &copy; 2026 EduCAT en 3D.</div>
+        </div>
+    </footer>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

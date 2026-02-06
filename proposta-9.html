@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang='ca'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>EduCAT en 3D - Diorames d'Ecosistemes</title>
+    <link rel='preconnect' href='https://fonts.googleapis.com'>
+    <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+    <link href='https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap' rel='stylesheet'>
+    <link rel='stylesheet' href='style.css'>
+    <link rel='manifest' href='manifest.json'>
+    <script src='https://unpkg.com/lucide@latest'></script>
+    <script>if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }</script>
+    <style>
+        body { background-color: #f8fafc; background-image: radial-gradient(#cbd5e1 1px, transparent 1px); background-size: 30px 30px; }
+        .slide-container { max-width: 1200px; margin: 40px auto; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.1); border: 1px solid #e2e8f0; position: relative; }
+        .slide-header { background: #0284c7; color: white; padding: 25px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid #0274ae; }
+        .slide-header h1 { margin: 0; font-size: 2rem; font-weight: 800; font-family: 'Plus Jakarta Sans', sans-serif; }
+        .slide-body { display: block; padding: 40px; }
+        .challenge-box { background: #f0f9ff; border-left: 8px solid #0284c7; padding: 30px; border-radius: 12px; margin-bottom: 40px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); width: 100%; box-sizing: border-box; }
+        .pregunta-repte { font-size: 1.6rem; color: #0369a1; font-weight: 800; margin-bottom: 15px; font-style: italic; }
+        .narrativa-text { font-size: 1.1rem; color: #334155; line-height: 1.7; }
+        .sequence-box { margin-bottom: 40px; padding: 30px; border: 1px solid #e2e8f0; border-radius: 20px; background: white; width: 100%; box-sizing: border-box; }
+        .rubric-box { margin-bottom: 40px; width: 100%; box-sizing: border-box; }
+        .iso-decoration { position: fixed; bottom: 40px; right: 40px; z-index: -1; opacity: 0.1; transform: scale(3); pointer-events: none; }
+        
+        /* 2D Illustration Placeholder */
+        .illustration-placeholder {
+            width: 100%;
+            height: 300px;
+            background: #f1f5f9;
+            border-radius: 24px;
+            margin-bottom: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border: 2px dashed #cbd5e1;
+            color: #64748b;
+            gap: 15px;
+        }
+        .illustration-placeholder i { width: 64px; height: 64px; opacity: 0.5; }
+        .illustration-placeholder span { font-weight: 600; font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+    <header class='main-header'>
+        <div class='container header-content'>
+            <a href='index.html' class='logo' style='text-decoration: none;'>
+                <i data-lucide='box'></i>
+                <span>EduCAT en 3D</span>
+            </a>
+            <nav><a href='index.html#propostes'>Tornar a Propostes</a></nav>
+        </div>
+    </header>
+    <div class='slide-container'>
+        <div class='slide-header'>
+            <div>
+                <h1>Diorames d'Ecosistemes</h1>
+                <div class='area-badge' style='margin-bottom:0; background:rgba(255,255,255,0.2); color:white;'>Coneixement del Medi Natural + Educació Artística</div>
+            </div>
+            <button onclick='window.print()' class='btn-print'><i data-lucide='printer'></i> Imprimir Proposta</button>
+        </div>
+        <div class='slide-body'>
+            <div class='challenge-box'>
+                <div class='pregunta-repte'>Com podem representar l'equilibri fràgil de la natura en un format explorable?</div>
+                <div class='narrativa-text'>Crea un diorama 3D que representi un ecosistema. Has de situar flora i fauna en les seves posicions correctes, respectant cadenes tròfiques.</div>
+            </div>
+
+            <div class='illustration-placeholder'><i data-lucide='map'></i><span>Il·lustració del Projecte: Diorames d'Ecosistemes</span></div>
+            
+            <div class='sequence-box'>
+                <h2 style='color:#0284c7; display:flex; align-items:center; gap:10px; margin-bottom:20px;'><i data-lucide='list-checks'></i> Seqüència d'Activitats Prèvies</h2>
+                <ul class='checklist'><li class='checklist-item'><i data-lucide='circle' class='check-icon' style='width:18px;'></i><span>Activitat 1: Tria un ecosistema i investiga quins animals i plantes hi viuen.</span></li><li class='checklist-item'><i data-lucide='circle' class='check-icon' style='width:18px;'></i><span>Activitat 2: Dibuixa una xarxa alimentària: qui menja a qui?</span></li><li class='checklist-item'><i data-lucide='circle' class='check-icon' style='width:18px;'></i><span>Activitat 3: Analitza le terreny: muntanyós, pla o submarí?</span></li><li class='checklist-item'><i data-lucide='circle' class='check-icon' style='width:18px;'></i><span>Activitat 4: Selecciona les icones 3D que representen les 3 espècies més importants.</span></li><li class='checklist-item'><i data-lucide='circle' class='check-icon' style='width:18px;'></i><span>Activitat 5: Composa l'escena digital situant cada ésser viu en el seu lloc.</span></li><li class='checklist-item'><i data-lucide='circle' class='check-icon' style='width:18px;'></i><span>Activitat 6: Afegeix elements del medi inert per completar el diorama.</span></li></ul>
+            </div>
+            
+            <div class='rubric-box'>
+                <h2 style='color:#0284c7; display:flex; align-items:center; gap:10px; margin-bottom:20px;'><i data-lucide='clipboard-check'></i> Rúbrica: Avaluació del meu Progrés</h2>
+                <table class='rubric-table'>
+                    <thead><tr><th style='width:15%'>Criteri</th><th style='width:21.25%'>Novell</th><th style='width:21.25%'>Aprenent</th><th style='width:21.25%'>Avançat</th><th style='width:21.25%'>Expert</th></tr></thead>
+                    <tbody><tr><td class='rubric-header-col'>Ciència/Ecologia</td><td class='rubric-level'><span class='rubric-level-title'>Novell</span><span class='rubric-desc'>He barrejat animals de diferents continents.</span></td><td class='rubric-level'><span class='rubric-level-title'>Aprenent</span><span class='rubric-desc'>He posat un animal i una planta que coincideixen.</span></td><td class='rubric-level'><span class='rubric-level-title'>Avançat</span><span class='rubric-desc'>Represento bé la cadena tròfica de l'ecosistema.</span></td><td class='rubric-level'><span class='rubric-level-title'>Expert</span><span class='rubric-desc'>Analitzo l'equilibri de l'ecosistema amb precisió científica.</span></td></tr><tr><td class='rubric-header-col'>Composició Espacial</td><td class='rubric-level'><span class='rubric-level-title'>Novell</span><span class='rubric-desc'>Totes les peces estan amuntegades.</span></td><td class='rubric-level'><span class='rubric-level-title'>Aprenent</span><span class='rubric-desc'>He situat els animals pel terra o l'aire.</span></td><td class='rubric-level'><span class='rubric-level-title'>Avançat</span><span class='rubric-desc'>He creat un escenari 3D amb fons i relleu.</span></td><td class='rubric-level'><span class='rubric-level-title'>Expert</span><span class='rubric-desc'>La distribució és realista i crea una sensació d'entorn viu.</span></td></tr><tr><td class='rubric-header-col'>Detall Digital</td><td class='rubric-level'><span class='rubric-level-title'>Novell</span><span class='rubric-desc'>He usat formes geomètriques sense modificar.</span></td><td class='rubric-level'><span class='rubric-level-title'>Aprenent</span><span class='rubric-desc'>He canviat colors i mides bàsiques.</span></td><td class='rubric-level'><span class='rubric-level-title'>Avançat</span><span class='rubric-desc'>He personalitzat els elements per fer-los realistes.</span></td><td class='rubric-level'><span class='rubric-level-title'>Expert</span><span class='rubric-desc'>He creat formes orgàniques complexes i detallades.</span></td></tr><tr><td class='rubric-header-col'>Creativitat</td><td class='rubric-level'><span class='rubric-level-title'>Novell</span><span class='rubric-desc'>He copiat un diorama de l'exemple.</span></td><td class='rubric-level'><span class='rubric-level-title'>Aprenent</span><span class='rubric-desc'>He fet algun canvi per fer-lo propi.</span></td><td class='rubric-level'><span class='rubric-level-title'>Avançat</span><span class='rubric-desc'>És una escena original amb molta personalitat.</span></td><td class='rubric-level'><span class='rubric-level-title'>Expert</span><span class='rubric-desc'>He creat un ecosistema innovador que convida a explorar-lo.</span></td></tr></tbody>
+                </table>
+            </div>
+            
+            <div class='curriculum-section' style='margin-top: 40px; width: 100%;'>
+                <h2 style='color:#0284c7; display:flex; align-items:center; gap:10px; margin-bottom:20px;'><i data-lucide='book-open'></i> Currículum Detallat (Cicle Superior)</h2>
+                <div class='curriculum-grid'>
+                    <div class='curriculum-section' style='padding:0; border:none;'>
+                        <table class='curriculum-table'>
+                            <tr><td class='label-cell'>Àrees Implicades</td><td class='content-cell'><strong>Coneixement del Medi Natural, Educació Artística</strong></td></tr>
+                            <tr><td class='label-cell'>Competències Específiques</td><td class='content-cell'>Medi Natural (CE2): Analitzar fenòmens naturals a partir del mètode científic. Artística (CE3): Experimentar amb mitjans multimodals per expressar idees.</td></tr>
+                            <tr><td class='label-cell'>Criteris d'Avaluació</td><td class='content-cell'>2.1 Reconèixer les interdependències en un ecosistema. 3.2 Combinar diferents llenguatges visuals.</td></tr>
+                            <tr><td class='label-cell'>Sabers</td><td class='content-cell'>Cultura científica: La vida al nostre planeta. Artística: Educació plàstica.</td></tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class='iso-decoration'><i data-lucide='map' style='color: #0284c7'></i></div>
+        </div>
+    </div>
+    <div class='nav-footer'><a href='index.html#propostes' class='btn-back'><i data-lucide='arrow-left'></i> Tornar al llistat de reptes</a></div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
